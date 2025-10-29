@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<AppSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <LogoPath>logo.png</LogoPath>
+  <AppName>打印机安装器</AppName>
+  <DomainUsername />
+  <DomainPassword />
+</AppSettings>
